@@ -1,0 +1,302 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  letter-spacing: -0.5px;
+  font-family: "Inter", sans-serif;
+}
+:root {
+  /* Typography */
+  --fontSize-xs: 0.5rem;
+  --fontSize-small: 0.875rem;
+  --fontSize-medium: 1rem;
+  --fontSize-large: 1.5rem;
+  --fontWeight-xs: 300;
+  --fontWeight-small: 400;
+  --fontWeight-medium: 500;
+  --fontWeight-semiBold: 600;
+  --fontWeight-Bold: 700;
+  --letterSpacing-small: -1px;
+  --letterSpacing-medium: -0.5px;
+  --letterSpacing-normal: -0.85px;
+  --lineHeight-small: 24px;
+  --lineHeight-medium: 33px;
+  --lineHeight-big: 44px;
+
+  /* Spacing */
+  --space1: 0.2rem;
+  --space2: 0.4rem;
+  --space3: 0.5rem;
+  --space4: 0.6rem;
+  --space5: 0.8rem;
+  --space6: 0.9rem;
+  --space7: 1rem;
+  --space8: 1.2rem;
+  --space9: 1.5rem;
+  --space10: 2rem;
+  --space11: 3rem;
+
+  /* Radius */
+  --radius1: 0.3rem;
+  --radius2: 0.4rem;
+  --radius3: 1000rem;
+
+  /* Color */
+  --bgColor: #0e182a;
+  --headingTextColor: #ffffff;
+  --bodyTextColor: #9aa0a6;
+  --borderColor: #f2f4f7;
+  --emailBgColor: #191919;
+  --emailTextColor: #f2f4f7;
+  --buttonColor: #4f46e5;
+  --onButtonColor: #ffffff;
+
+  /* Clamp Variables */
+
+  --minimumSizeH3: 1rem;
+  --maximumSizeH3: 1.2rem;
+  --clampVariableH3: clamp(
+    var(--minimumSizeH3),
+    1vw + 0.8rem,
+    var(--maximumSizeH3)
+  );
+}
+
+[dark-theme="dark"] {
+  --bgColor: #0e182a;
+  --headingTextColor: #ffffff;
+  --bodyTextColor: #9aa0a6;
+  --borderColor: #f2f4f7;
+  --emailBgColor: #191919;
+  --emailTextColor: #f2f4f7;
+  --buttonColor: #4f46e5;
+  --onButtonColor: #ffffff;
+}
+
+.invite-member-section {
+  width: 100%;
+  height: auto;
+  background-color: var(--bgColor);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space11) var(--space10);
+}
+
+.form {
+  width: 60%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: var(--space10);
+  row-gap: var(--space10);
+}
+
+.top-form-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: var(--space8);
+}
+
+.icon-text-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+
+.icon-container {
+  width: fit-content;
+  height: auto;
+}
+
+.icon-container span {
+  font-size: 4rem;
+  color: var(--bodyTextColor);
+}
+
+.add-members-text {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: var(--space2);
+}
+
+.add-members-text h3 {
+  font-size: var(--clampVariableH3);
+  color: var(--headingTextColor);
+}
+
+.add-members-text p {
+  font-size: var(--fontSize-medium);
+  color: var(--bodyTextColor);
+  text-align: center;
+  max-width: 84%;
+}
+
+.enter-email-button-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: var(--space7);
+}
+
+.enter-email-button-container input {
+  width: 74%;
+  height: auto;
+  padding: 0.5rem 1rem;
+  background-color: var(--bodyTextColor);
+  border: none;
+  outline: none;
+  border-radius: var(--radius1);
+}
+
+input:focus {
+  outline: var(--buttonColor);
+  border: 2px solid var(--buttonColor);
+}
+
+.enter-email-button-container button {
+  background-color: var(--buttonColor);
+  color: var(--onButtonColor);
+  border: none;
+  outline: none;
+  padding: var(--space4) var(--space5);
+  font-weight: var(--fontWeight-medium);
+  border-radius: var(--radius2);
+}
+
+.bottom-form-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: var(--space9);
+}
+
+.previous-members-text-container p {
+  font-size: var(--fontSize-medium);
+  font-weight: var(--fontWeight-medium);
+  color: var(--bodyTextColor);
+}
+
+.list-of-members-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: var(--space7);
+  border-bottom: 1px solid #9ca3af;
+  padding: var(--space6);
+}
+
+.member-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #9ca3af;
+  padding: var(--space6);
+}
+
+.member-image-detail-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: var(--space7);
+}
+
+.member-image-container {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius3);
+}
+
+.member-image-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius3);
+}
+
+.member-detail-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: var(--space1);
+}
+
+.member-detail-container h3 {
+  font-size: var(--clampVariableH3);
+  color: var(--headingTextColor);
+  font-weight: var(--fontWeight-medium);
+}
+
+.member-detail-container p {
+  font-size: var(--fontSize-medium);
+  color: var(--bodyTextColor);
+  font-weight: var(--fontWeight-small);
+}
+
+.members-invite-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: var(--space1);
+}
+
+.members-invite-container span {
+  color: var(--bodyTextColor);
+}
+
+.members-invite-container p {
+  font-size: var(--fontSize-medium);
+  font-weight: var(--fontWeight-medium);
+  color: var(--headingTextColor);
+}
+
+/* Dark Mode */
+
+@media (prefers-color-scheme: dark) {
+}
+
+/* Media Query */
+@media screen and (max-width: 860px) {
+}
+
+@media screen and (max-width: 860px) {
+}
+
+@media screen and (max-width: 860px) {
+}
